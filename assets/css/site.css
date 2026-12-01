@@ -230,6 +230,12 @@ svg { width: 1em; height: 1em; flex: none; }
 
 /* ateliers */
 .ateliers .wrap { display: grid; grid-template-columns: 1fr minmax(0, 470px); gap: 64px; align-items: start; }
+.perks { list-style: none; margin: -14px 0 34px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.perks li { display: flex; gap: 14px; align-items: flex-start; padding: 16px 18px; border-radius: 18px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); color: var(--mute); font-size: 14.5px; line-height: 1.5; }
+.perks svg { font-size: 20px; color: var(--matcha-d); margin-top: 2px; }
+.perks b { display: block; color: var(--ink); font-size: 15.5px; margin-bottom: 2px; }
+.perks a { color: var(--bord); font-weight: 600; text-decoration: underline; text-decoration-color: var(--lime); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+@media (max-width: 980px) { .perks { grid-template-columns: 1fr; margin-top: -6px; } }
 .facts { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 12px; }
 .facts li { display: flex; gap: 16px; align-items: flex-start; padding: 16px 18px; border-radius: 18px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
 .facts svg { font-size: 22px; color: var(--matcha-d); margin-top: 2px; }
